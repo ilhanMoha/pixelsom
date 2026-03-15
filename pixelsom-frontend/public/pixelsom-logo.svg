@@ -1,0 +1,20 @@
+<svg width="360" height="90" viewBox="0 0 360 90" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PixelSom logo">
+  <defs>
+    <linearGradient id="logoG" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#9a6cff"/>
+      <stop offset="100%" stop-color="#4a1e78"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="6" y="13" width="64" height="64" rx="16" fill="url(#logoG)"/>
+  <rect x="10" y="46" width="10" height="10" fill="#ffffff" opacity="0.95"/>
+  <rect x="20" y="36" width="10" height="10" fill="#ffffff" opacity="0.95"/>
+  <rect x="30" y="26" width="10" height="10" fill="#ffffff" opacity="0.95"/>
+  <rect x="40" y="16" width="10" height="10" fill="#ffffff" opacity="0.95"/>
+  <rect x="40" y="36" width="10" height="10" fill="#ffffff" opacity="0.95"/>
+  <rect x="30" y="46" width="10" height="10" fill="#ffffff" opacity="0.95"/>
+  <rect x="20" y="56" width="10" height="10" fill="#ffffff" opacity="0.95"/>
+
+  <text x="86" y="61" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="#4a1e78">Pixel</text>
+  <text x="238" y="61" font-family="Poppins, Segoe UI, Arial, sans-serif" font-size="52" font-weight="400" fill="#9a6cff">Som</text>
+</svg>
